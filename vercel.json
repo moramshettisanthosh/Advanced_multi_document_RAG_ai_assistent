@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/node",
+      "config": {
+        "nodeVersion": "20.x",
+        "zeroConfig": true
+      }
+    }
+  ],
+  "env": {
+    "NODE_ENV": "production"
+  },
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/dist/server.cjs"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/dist/server.cjs"
+    }
+  ]
+}

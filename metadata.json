@@ -1,0 +1,6 @@
+{
+  "name": "Advanced Multi-Document RAG AI Assistant",
+  "description": "Interactive multi-document RAG assistant with hybrid retrieval, parent-child chunking, reranking, source citations, visual analytics dashboard, and voice support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
